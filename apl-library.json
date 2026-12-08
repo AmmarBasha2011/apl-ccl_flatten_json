@@ -1,0 +1,20 @@
+{
+  "name": "ccl_flatten_json",
+  "package": "ccl-flatten-json",
+  "version": "1.0.0",
+  "title": "مكتبة ccl_flatten_json — مكتبة flatten_json للغة APL للغة APL",
+  "description": "مكتبة flatten_json للغة APL. كلمات عربية للغة APL تلف حزمة flatten_json.",
+  "entry": "ccl_flatten_json_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ccl-flatten-json"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ccl_flatten_json"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ccl_flatten_json"
+}
