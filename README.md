@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة ccl_flatten_json للغة APL
 
 مكتبة flatten_json للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `flatten_json`.
